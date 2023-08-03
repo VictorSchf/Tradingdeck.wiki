@@ -1,4 +1,4 @@
-# Tradingdeck 1.3 Released on 17.03.2023
+# Tradingdeck 1.3 Released on 17.03.2023!
 
 A early Beta for Accounts was added and a Demo for the "Favourites system" was introduced
 
